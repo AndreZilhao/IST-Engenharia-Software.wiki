@@ -1,6 +1,6 @@
 ![https://avatars1.githubusercontent.com/u/16595034?v=3&s=200|alt="IST - ES Logo"|height=210px|width=210px](https://avatars1.githubusercontent.com/u/16595034?v=3&s=200)
 
-[MyDrive](https://github.com/tecnico-softeng/es16tg_12-project/wiki)
+[MyDrive](https://github.com/AndreZilhao/IST-Engenharia-Software/wiki)
 ===============
 
 ####[[First-Sprint]]  
