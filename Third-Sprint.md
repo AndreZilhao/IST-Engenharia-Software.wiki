@@ -9,7 +9,7 @@
 [66355 André Ascenção](https://github.com/andrefsascensao)  
 
 ######UML:  
-![]([[myDrive-Final-Sprint.png]])
+![[myDrive-Final-Sprint.png]])
 
 ######Backlog:
 * [Create new User type, Guest](https://github.com/tecnico-softeng/es16tg_12-project/issues/86)
