@@ -1,7 +1,7 @@
 ### **current stable**
 
 [[[release-v3.1-blue.png]]](../archive/R_3.1.zip)
-[[[release-v3.0-blue.png]]](../archive/R_3.0.zip)
+[[[release-v3.0-blue.png]]](../archive/R_3.zip)
 
 -------------
 _older versions_
