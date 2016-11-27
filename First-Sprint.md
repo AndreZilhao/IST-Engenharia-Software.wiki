@@ -9,7 +9,7 @@
 [66355 André Ascenção](https://github.com/andrefsascensao)  
 
 ######UML:  
-![](https://github.com/tecnico-softeng/es16tg_12-project/blob/R_1.1/info/myDrive.png)
+[[myDrive-First-Sprint.png]]
 
 ######Backlog:
 
