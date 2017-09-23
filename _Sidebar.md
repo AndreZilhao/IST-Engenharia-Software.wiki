@@ -3,13 +3,13 @@
 [MyDrive](https://github.com/AndreZilhao/IST-Engenharia-Software/wiki)
 ===============
 
-####[[First-Sprint]]  
-####[[Second-Sprint]]
+#### [[First-Sprint]]  
+#### [[Second-Sprint]]
 - [[2S1]]
 - [[2S2]]
 - [[2S3]]  
 
-####[[Third-Sprint]]
+#### [[Third-Sprint]]
 - [[3S1]]
 - [[3S2]]
 - [[3S3]]
